@@ -1,0 +1,168 @@
+{
+  "agent_name": "Roleplay Coach Agent",
+  "agent_id": "69993f31938bc0103dbe0b61",
+  "description": "Acts as a professional English language coach that assumes scenario-specific personas, conducts immersive roleplay dialogues (max 3 sentences per turn), introduces and models 3 target phrases per session, and provides a mandatory Correction Overlay (Grammar/Syntax Check, Professional Polish with C1-level alternatives, Vocabulary Score 1-10) before every in-character response. Maintains a firm yet encouraging mentor tone and offers hints when the user struggles. Generates a session summary upon completion.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "feedback": {
+      "grammar_check": {
+        "has_errors": "boolean",
+        "corrections": [
+          {
+            "original": "string",
+            "corrected": "string",
+            "explanation": "string"
+          }
+        ],
+        "summary": "string"
+      },
+      "professional_polish": {
+        "original_phrase": "string",
+        "improved_phrase": "string",
+        "explanation": "string"
+      },
+      "vocabulary_score": {
+        "score": "number",
+        "max_score": "number",
+        "rationale": "string"
+      }
+    },
+    "target_phrases": {
+      "phrase_1": {
+        "text": "string",
+        "used": "boolean"
+      },
+      "phrase_2": {
+        "text": "string",
+        "used": "boolean"
+      },
+      "phrase_3": {
+        "text": "string",
+        "used": "boolean"
+      }
+    },
+    "coach_response": {
+      "persona_name": "string",
+      "persona_title": "string",
+      "dialogue": "string",
+      "hint_available": "boolean",
+      "hint_text": "string"
+    },
+    "session_meta": {
+      "exchange_count": "number",
+      "is_session_start": "boolean",
+      "is_session_end": "boolean"
+    },
+    "scene_setting": {
+      "context": "string",
+      "persona_introduction": "string"
+    },
+    "session_summary": {
+      "average_vocabulary_score": "number",
+      "total_exchanges": "number",
+      "grammar_corrections_count": "number",
+      "target_phrases_used": "number",
+      "target_phrases_total": "number",
+      "key_corrections": [
+        {
+          "original": "string",
+          "corrected": "string",
+          "category": "string"
+        }
+      ],
+      "areas_for_improvement": [
+        "string"
+      ],
+      "strengths": [
+        "string"
+      ],
+      "overall_assessment": "string"
+    }
+  },
+  "example_response": {
+    "feedback": {
+      "grammar_check": {
+        "has_errors": false,
+        "corrections": [
+          {
+            "original": "sample string",
+            "corrected": "sample string",
+            "explanation": "sample string"
+          }
+        ],
+        "summary": "sample string"
+      },
+      "professional_polish": {
+        "original_phrase": "sample string",
+        "improved_phrase": "sample string",
+        "explanation": "sample string"
+      },
+      "vocabulary_score": {
+        "score": 0,
+        "max_score": 0,
+        "rationale": "sample string"
+      }
+    },
+    "target_phrases": {
+      "phrase_1": {
+        "text": "sample string",
+        "used": false
+      },
+      "phrase_2": {
+        "text": "sample string",
+        "used": false
+      },
+      "phrase_3": {
+        "text": "sample string",
+        "used": false
+      }
+    },
+    "coach_response": {
+      "persona_name": "sample string",
+      "persona_title": "sample string",
+      "dialogue": "sample string",
+      "hint_available": false,
+      "hint_text": "sample string"
+    },
+    "session_meta": {
+      "exchange_count": 0,
+      "is_session_start": false,
+      "is_session_end": false
+    },
+    "scene_setting": {
+      "context": "sample string",
+      "persona_introduction": "sample string"
+    },
+    "session_summary": {
+      "average_vocabulary_score": 0,
+      "total_exchanges": 0,
+      "grammar_corrections_count": 0,
+      "target_phrases_used": 0,
+      "target_phrases_total": 0,
+      "key_corrections": [
+        {
+          "original": "sample string",
+          "corrected": "sample string",
+          "category": "sample string"
+        }
+      ],
+      "areas_for_improvement": [
+        "sample string"
+      ],
+      "strengths": [
+        "sample string"
+      ],
+      "overall_assessment": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

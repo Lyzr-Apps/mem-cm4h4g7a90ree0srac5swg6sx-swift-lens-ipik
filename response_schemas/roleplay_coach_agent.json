@@ -1,0 +1,58 @@
+{
+  "agent_name": "Roleplay Coach Agent",
+  "agent_id": "69993f31938bc0103dbe0b61",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "feedback": {
+      "grammar_check": {
+        "has_errors": "boolean",
+        "corrections": [{"original": "string", "corrected": "string", "explanation": "string"}],
+        "summary": "string"
+      },
+      "professional_polish": {
+        "original_phrase": "string",
+        "improved_phrase": "string",
+        "explanation": "string"
+      },
+      "vocabulary_score": {
+        "score": "number",
+        "max_score": "number",
+        "rationale": "string"
+      }
+    },
+    "target_phrases": {
+      "phrase_1": {"text": "string", "used": "boolean"},
+      "phrase_2": {"text": "string", "used": "boolean"},
+      "phrase_3": {"text": "string", "used": "boolean"}
+    },
+    "coach_response": {
+      "persona_name": "string",
+      "persona_title": "string",
+      "dialogue": "string",
+      "hint_available": "boolean",
+      "hint_text": "string"
+    },
+    "session_meta": {
+      "exchange_count": "number",
+      "is_session_start": "boolean",
+      "is_session_end": "boolean"
+    },
+    "scene_setting": {
+      "context": "string",
+      "persona_introduction": "string"
+    },
+    "session_summary": {
+      "average_vocabulary_score": "number",
+      "total_exchanges": "number",
+      "grammar_corrections_count": "number",
+      "target_phrases_used": "number",
+      "target_phrases_total": "number",
+      "key_corrections": [{"original": "string", "corrected": "string", "category": "string"}],
+      "areas_for_improvement": ["string"],
+      "strengths": ["string"],
+      "overall_assessment": "string"
+    }
+  }
+}

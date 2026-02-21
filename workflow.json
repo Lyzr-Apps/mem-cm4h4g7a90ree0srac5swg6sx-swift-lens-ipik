@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Scenario Selection & Chat",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "roleplay_coach_agent",
+      "type": "Agent",
+      "label": "Roleplay Coach Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Coaching Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "roleplay_coach_agent"
+    },
+    {
+      "source": "roleplay_coach_agent",
+      "target": "output_node"
+    }
+  ]
+}

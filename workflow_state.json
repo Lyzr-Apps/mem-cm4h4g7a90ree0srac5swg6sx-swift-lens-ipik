@@ -1,0 +1,15 @@
+{
+  "agents": {
+    "roleplay_coach_agent": {
+      "agent_id": "69993f31938bc0103dbe0b61",
+      "name": "Roleplay Coach Agent",
+      "type": "single",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_voice": false,
+      "has_image_output": false,
+      "has_file_output": false,
+      "has_schedule": false
+    }
+  }
+}
